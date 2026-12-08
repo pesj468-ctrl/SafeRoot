@@ -37,9 +37,9 @@ class MainActivity : Activity() {
         scroll.addView(content)
         setContentView(scroll)
 
-        addText("SAFEROOT", 13, accent, true)
-        addText("设备与 Root 状态检查", 25, primaryText, true, 8)
-        addText("本版本仅进行本地只读检查，不会尝试提权或修改系统。", 14, secondaryText, false, 8)
+        content.addText("SAFEROOT", 13, accent, true)
+        content.addText("设备与 Root 状态检查", 25, primaryText, true, 8)
+        content.addText("本版本仅进行本地只读检查，不会尝试提权或修改系统。", 14, secondaryText, false, 8)
 
         addPanel {
             addText("设备信息", 17, accent, true)
@@ -80,7 +80,7 @@ class MainActivity : Activity() {
             setOnClickListener { render() }
         }
         content.addView(refresh, LinearLayout.LayoutParams(-1, dp(48)).apply { topMargin = dp(8) })
-        addText("SafeRoot v0.1.0 · 只读原型", 12, secondaryText, false, 22)
+        content.addText("SafeRoot v0.1.0 · 只读原型", 12, secondaryText, false, 22)
     }
 
     private fun collectFindings(): List<Pair<String, Boolean>> {
