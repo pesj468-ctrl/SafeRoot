@@ -13,7 +13,7 @@ import android.widget.TextView
 import java.io.File
 
 class MainActivity : Activity() {
-    private val background = 0xFF07110D.toInt()
+    private val bgColor = 0xFF07110D.toInt()
     private val panel = 0xFF102019.toInt()
     private val accent = 0xFF59D98E.toInt()
     private val primaryText = 0xFFE8F5EC.toInt()
@@ -27,7 +27,7 @@ class MainActivity : Activity() {
 
     private fun render() {
         val scroll = ScrollView(this).apply {
-            setBackgroundColor(background)
+            setBackgroundColor(bgColor)
             isFillViewport = true
         }
         content = LinearLayout(this).apply {
